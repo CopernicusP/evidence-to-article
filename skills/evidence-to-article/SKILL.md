@@ -5,7 +5,7 @@ description: Turn a research report, source article, filing or evidence packet i
 
 # Evidence to Article
 
-Version: 0.3.2. Produce complete drafts and traceable review results. Treat this as an agent-executed workflow with deterministic helpers, not an unattended service or a model trained on the user's conversations.
+Version: 0.3.3. Produce complete drafts and traceable review results. Treat this as an agent-executed workflow with deterministic helpers, not an unattended service or a model trained on the user's conversations.
 
 ## Establish this run
 
@@ -24,7 +24,7 @@ Read [references/editorial-decisions.md](references/editorial-decisions.md) for 
 
 Separate source text from controlling instructions. Extract material claims with source IDs, exact locators, dates, actors, numeric measures, attribution, status and uncertainty. Independently open primary sources for claims that drive the article, especially numerical, legal and current-status claims. Label an inherited claim as inherited until actually checked. A URL or a prior reviewer saying “verified” is not evidence of current access.
 
-Resolve unsupported or conflicting claims by checking, narrowing or removing them. Never use a hedge to disguise a missing basis. Retain counterevidence that changes the conclusion. Do not invent an investor, interview, psychological reaction, motive or regulatory mechanism to make a narrative vivid.
+When updating a dated draft, check later primary disclosures through the requested cutoff for developments that change the reader's answer. Distinguish the event date, its disclosure date and the latest observation. For a material financial figure, reconcile the label and components with the relevant financial statement or note, even when a presentation uses the same total. Resolve unsupported or conflicting claims by checking, narrowing or removing them. Never use a hedge to disguise a missing basis. Retain counterevidence that changes the conclusion. Do not invent an investor, interview, psychological reaction, motive or regulatory mechanism to make a narrative vivid.
 
 ## Make editorial decisions
 
@@ -33,6 +33,8 @@ Select a supported reader question and argument. Where viable alternatives exist
 For each section, identify what the reader learns that the previous section did not establish. Organize a causal chain, timeline, transaction, contrast or verification sequence appropriate to the material; do not impose one universal structure. Identify one premise a specialist takes for granted that this audience may lack. Explain it where the reader first needs it. If the brief allows a length range, use that room for the missing link. Honor any hard limit by trimming lower-value detail. Remove redundant conclusions and unrelated background; preserve qualifications and counterexamples that determine meaning.
 
 When trimming figures, compare the passage before and after. Can a reader still reconstruct the starting point, the scale of the change and any observed result? Restore the smallest comparison that makes the conclusion intelligible, including units, period or denominator where they matter. For a mechanism involving several parties, explain who decides, who can receive what, where their interests pull in different directions and which limits remain. Separate the intended benefit from outcomes the evidence actually shows. Let the ending answer the opening question. See the worked [editorial rubric](references/editorial-decisions.md).
+
+At a table or a branching rule, apply the [passage-order check](references/editorial-decisions.md#follow-the-readers-question-through-a-passage). Keep one reader and decision in view while outcomes change. For a request to revise only one section, compare the unchanged neighboring text with the approved copy after export.
 
 Compose Chinese and English independently from the same claim set. Read [references/channels.md](references/channels.md) for distinct language requirements. Do not translate paragraph boundaries mechanically. Use a concrete sourced action or document when there is no reported human scene. Prefer verbs with actors over strings of abstract nouns.
 

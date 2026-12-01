@@ -31,6 +31,14 @@ On the current copy, read each earlier fix beside its new counterpart. Quote or 
 
 These questions can lead to different decisions about the same sentence. Accuracy alone cannot establish that a number belongs in the body. A procedural detail may be correct while leaving the reader's choices unexplained. Choose the closing perspective that fits the brief. The library example is fictional. Its source describes an approved four-week trial, a shift in Friday closing from six to eight, no change in seating, and no measurements of crowding.
 
+## Follow the reader's question through a passage
+
+Read the sentence before a table, the relevant row and the first paragraph after it together. If the lead promised an answer the table now makes possible, give that answer at the point of use. A change of actor or subject there can strand the reader even when each paragraph makes sense alone. If a consequence follows different rules under different conditions, follow the same person making the same decision in each branch. Group exceptions with the step they qualify. State the population behind each percentage when the threshold and the outcome count different things.
+
+Consider a fictional membership article that opens with a member asking whether a motion passed. A table shows 30 of 50 eligible members attended and 14 of 20 votes cast supported it. Under a rule requiring a majority present and a majority of votes cast in favor, the reader can now learn the motion passed. A paragraph about admitting new members can wait. To show the alternative outcome, keep the same motion and change attendance: with only 20 members present, even a unanimous vote fails the attendance requirement.
+
+During review, have a first-time reader identify the question still open at the table or section break, then continue reading and point to the answer. If the reader must backtrack, move the answer or regroup the cases before polishing transitions. When the editor approved the surrounding article, confine the repair to the marked passage and check both joins. Preserve essential qualifications and compare the rest of the delivered copy with the accepted version.
+
 ## Check what a first-time reader understood
 
 When the audience lacks the writer’s subject knowledge, assign `reader_teachback` in the readability lane to a fresh reviewer with the intended level of familiarity. Give them the current draft, an audience description and a neutral prompt such as “What changed, who can do what now, and which part did you have to guess?” Capture their first account in their own words and the passage they relied on. Until then, withhold the factual answer, the writer’s reasoning and earlier reviews. Label an agent’s response as a simulated audience reading. Attribute a human response only to the person who actually read that version.
@@ -44,6 +52,8 @@ If an actual reader’s response conflicts with an agent’s approval, preserve 
 ## Preserve meaning during editing
 
 For each changed material statement, compare actor and role; action; object or population; amount/unit/denominator/period; date versus as-of state; attribution; allegation versus finding; modal/negation; conditions; correlation versus cause. Check the surrounding paragraph. A sentence can preserve every number while changing what those numbers mean.
+
+For an as-of update, verify the status that matters to the reader against a dated filing, an authoritative current list or a direct announcement. A current list can establish the names publicly listed on the date checked. It cannot establish every unannounced event. A document permitting a future transaction does not establish completion. Where two sources label the same figure differently, inspect the underlying categories and name the verified measure. For example, a balance that includes short-term investments needs that component in its label even when a summary calls the whole balance cash.
 
 Use one ledger across languages, allowing different examples and emphasis when evidence supports them. Flag contradictions, not mere differences in length or order. References and identifiers may move to notes only if the reader can still understand and verify the claim.
 
