@@ -5,7 +5,7 @@ Turn a research report or evidence packet into a Chinese article and an English 
 
 Evidence to Article is the reusable writing and review core. It helps an agent choose a useful angle, explain the evidence in the reader's order, preserve an appropriate authorial voice, and review the finished text independently. Organization-specific wrappers provide audience, length, brand and delivery requirements.
 
-Current version: **0.3.3** · [Writing skill](skills/evidence-to-article/SKILL.md) · [Bilingual example](examples/library-hours/README.md) · [Organization profile](docs/organization-profile.template.md)
+Current version: **0.3.4** · [Writing skill](skills/evidence-to-article/SKILL.md) · [Bilingual example](examples/library-hours/README.md) · [Organization profile](docs/organization-profile.template.md)
 
 ## Try it
 
@@ -33,6 +33,10 @@ assign each applicable check to an independent reviewer. Have one writer integra
 中文也可以直接说：
 
 > 使用 evidence-to-article，把这份研究写成中文阅读稿和英文 Blog。读者是___，需要弄清___，篇幅是___。希望作者有自己的判断、语气自然；事实、条件和归因保留。按读者的理解顺序写，不要照着研究提纲压缩。
+
+## What 0.3.4 adds
+
+The [Chinese explainer guide](skills/evidence-to-article/references/channels.md#图文稿的主线与停顿) shows how to slow a case down, keep one reader in view and place illustrations at points where a reader can pause. It includes distinct checks for expanding a draft and adding images to approved copy.
 
 ## What 0.3.3 adds
 

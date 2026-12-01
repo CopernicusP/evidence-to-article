@@ -5,7 +5,7 @@ description: Turn a research report, source article, filing or evidence packet i
 
 # Evidence to Article
 
-Version: 0.3.3. Produce complete drafts and traceable review results. Treat this as an agent-executed workflow with deterministic helpers, not an unattended service or a model trained on the user's conversations.
+Version: 0.3.4. Produce complete drafts and traceable review results. Treat this as an agent-executed workflow with deterministic helpers, not an unattended service or a model trained on the user's conversations.
 
 ## Establish this run
 
@@ -37,6 +37,8 @@ When trimming figures, compare the passage before and after. Can a reader still 
 At a table or a branching rule, apply the [passage-order check](references/editorial-decisions.md#follow-the-readers-question-through-a-passage). Keep one reader and decision in view while outcomes change. For a request to revise only one section, compare the unchanged neighboring text with the approved copy after export.
 
 Compose Chinese and English independently from the same claim set. Read [references/channels.md](references/channels.md) for distinct language requirements. Do not translate paragraph boundaries mechanically. Use a concrete sourced action or document when there is no reported human scene. Prefer verbs with actors over strings of abstract nouns.
+
+For a dense Chinese explainer, or a request to slow down or add pictures, follow [图文稿的主线与停顿](references/channels.md#图文稿的主线与停顿). Keep the reader's decision in view across cases. Track requested expansion and illustration as separate changes to the last accepted text. When promoting an editorial method for reuse, try it on an unrelated topic and ask a fresh reader to explain the decision and what changes the outcome.
 
 Use [references/authorial-voice.md](references/authorial-voice.md) when the task calls for a more personal, engaging or less institutional article. Select a voice from the task or profile; let evidence support visible editorial judgment without inventing experience. Do not mistake a warm voice for stronger factual certainty, or neutral prose for an automatic quality standard.
 
